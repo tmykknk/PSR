@@ -1,0 +1,7 @@
+node_modules
+out
+.next
+.env.local
+.vercel
+tsconfig.tsbuildinfo
+.serena
