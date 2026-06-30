@@ -1,3 +1,7 @@
+[sample.webm](https://github.com/user-attachments/assets/3ab56f84-8781-4909-87c9-4561ecae6113)
+
+練習がてら作ったのもあり、かなりクオリティ低めです。
+
 # Why
 
 これまで Gemini 一辺倒だったので、重い腰を上げて Claude, Codex を使って何か作ってみようと思い立ったのがきっかけです。  
